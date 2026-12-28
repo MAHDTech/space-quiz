@@ -16,6 +16,6 @@
     },
     "devDependencies": {
         "html-validate": "11.23.0",
-        "vnu-jar": "26.11.26"
+        "vnu-jar": "26.12.22"
     }
 }
